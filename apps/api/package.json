@@ -10,12 +10,12 @@
     "start": "node --enable-source-maps dist/main.js"
   },
   "devDependencies": {
-    "@nestjs/testing": "12.6.0",
+    "@nestjs/testing": "12.6.3",
     "@swc/core": "1.16.22",
     "@types/cookie-parser": "1.4.10",
     "@types/express": "5.0.6",
     "@types/fhir": "0.0.44",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "@types/pdfkit": "0.17.7",
     "@types/pg": "8.23.1",
     "@types/supertest": "7.2.1",
@@ -26,9 +26,9 @@
   "dependencies": {
     "@crm/policy": "*",
     "@crm/shared": "*",
-    "@nestjs/common": "12.6.0",
-    "@nestjs/core": "12.6.0",
-    "@nestjs/platform-express": "12.6.0",
+    "@nestjs/common": "12.6.3",
+    "@nestjs/core": "12.6.3",
+    "@nestjs/platform-express": "12.6.3",
     "@prisma/adapter-pg": "7.10.1",
     "@prisma/client": "7.10.1",
     "argon2": "0.45.2",
