@@ -19,7 +19,7 @@
     "@types/pdfkit": "0.17.7",
     "@types/pg": "8.23.1",
     "@types/supertest": "7.2.1",
-    "concurrently": "10.0.7",
+    "concurrently": "10.1.0",
     "supertest": "7.3.2",
     "unplugin-swc": "2.0.0"
   },
