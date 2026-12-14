@@ -11,15 +11,15 @@
   },
   "devDependencies": {
     "@nestjs/testing": "12.6.3",
-    "@swc/core": "1.16.22",
+    "@swc/core": "1.16.30",
     "@types/cookie-parser": "1.4.10",
     "@types/express": "5.0.6",
     "@types/fhir": "0.0.44",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@types/pdfkit": "0.17.7",
     "@types/pg": "8.23.1",
     "@types/supertest": "7.2.1",
-    "concurrently": "10.0.7",
+    "concurrently": "10.1.0",
     "supertest": "7.3.2",
     "unplugin-swc": "2.0.0"
   },
